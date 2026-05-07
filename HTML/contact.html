@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Balloon Elite</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root { --gold: #D4AF37; --dark: #0a0a0a; }
+        body { background: var(--dark); color: white; font-family: 'Poppins', sans-serif; }
+        nav { padding: 30px 10%; display: flex; justify-content: space-between; align-items: center; background: rgba(0,0,0,0.9); }
+        .logo { font-family: 'Playfair Display'; font-size: 1.8rem; color: var(--gold); text-decoration: none; }
+        .nav-links a { color: white; text-decoration: none; margin-left: 30px; font-weight: 600; font-size: 0.8rem; }
+
+        .contact-container { padding: 100px 10%; display: grid; grid-template-columns: 1fr 1fr; gap: 80px; }
+        .quote-box { font-family: 'Playfair Display'; font-style: italic; font-size: 2.5rem; color: var(--gold); line-height: 1.2; border-left: 5px solid var(--gold); padding-left: 30px; }
+        
+        .contact-form { background: #111; padding: 40px; border-radius: 10px; }
+        .form-group { margin-bottom: 20px; }
+        label { display: block; font-size: 0.7rem; color: #777; margin-bottom: 5px; text-transform: uppercase; }
+        input, textarea { width: 100%; background: #1a1a1a; border: 1px solid #333; padding: 15px; color: white; border-radius: 5px; }
+        button { width: 100%; background: var(--gold); color: black; padding: 15px; border: none; font-weight: 800; cursor: pointer; border-radius: 5px; }
+        
+        .info { margin-top: 40px; }
+        .info p { color: #888; margin-bottom: 10px; }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="index.html" class="logo">ELITE BALLOONS</a>
+        <div class="nav-links">
+            <a href="index.html">HOME</a>
+            <a href="services.html">SERVICES</a>
+            <a href="contact.html">CONTACT</a>
+        </div>
+    </nav>
+
+    <div class="contact-container">
+        <div>
+            <div class="quote-box">
+                "Life is a party. Dress it like one."
+            </div>
+            <div class="info">
+                <h3>Vibe Check</h3>
+                <p>📍 777 Luxury Lane, Atlantic City, NJ</p>
+                <p>📞 (267) 707-4926</p>
+                <p>✉️ events@balloonelite.com</p>
+            </div>
+        </div>
+
+        <div class="contact-form">
+            <form>
+                <div class="form-group">
+                    <label>Your Name</label>
+                    <input type="text" placeholder="John Doe">
+                </div>
+                <div class="form-group">
+                    <label>Event Date</label>
+                    <input type="date">
+                </div>
+                <div class="form-group">
+                    <label>Message</label>
+                    <textarea rows="5" placeholder="Tell us about your dream event..."></textarea>
+                </div>
+                <button type="submit">SEND INQUIRY</button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>

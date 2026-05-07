@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services | Balloon Elite</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root { --gold: #D4AF37; --dark: #0a0a0a; --white: #ffffff; }
+        body { background: var(--dark); color: white; font-family: 'Poppins', sans-serif; }
+        nav { padding: 30px 10%; display: flex; justify-content: space-between; align-items: center; background: rgba(0,0,0,0.9); }
+        .logo { font-family: 'Playfair Display'; font-size: 1.8rem; color: var(--gold); text-decoration: none; }
+        .nav-links a { color: white; text-decoration: none; margin-left: 30px; font-weight: 600; font-size: 0.8rem; }
+        
+        .header { text-align: center; padding: 80px 10%; }
+        .header h1 { font-family: 'Playfair Display'; font-size: 4rem; margin-bottom: 20px; }
+
+        .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; padding: 0 10% 100px; }
+        .service-card { background: #151515; padding: 40px; border-radius: 2px; border: 1px solid #222; transition: 0.4s; position: relative; overflow: hidden; }
+        .service-card:hover { border-color: var(--gold); transform: translateY(-10px); }
+        .service-card h3 { color: var(--gold); font-family: 'Playfair Display'; font-size: 1.8rem; margin-bottom: 15px; }
+        .service-card p { color: #888; font-size: 0.9rem; line-height: 1.6; }
+        .price-tag { display: inline-block; margin-top: 20px; font-weight: 800; letter-spacing: 1px; color: var(--white); }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="index.html" class="logo">ELITE BALLOONS</a>
+        <div class="nav-links">
+            <a href="index.html">HOME</a>
+            <a href="services.html">SERVICES</a>
+            <a href="contact.html">CONTACT</a>
+        </div>
+    </nav>
+
+    <div class="header">
+        <h1>Our <span style="color:var(--gold)">Curations</span></h1>
+        <p>Expertly designed installations for those who demand the best.</p>
+    </div>
+
+    <div class="services-grid">
+        <div class="service-card">
+            <h3>Organic Arches</h3>
+            <p>Flowing, natural installations that mimic the movement of clouds. Custom color palettes available.</p>
+            <div class="price-tag">STARTING AT $450</div>
+        </div>
+        <div class="service-card">
+            <h3>Corporate Branding</h3>
+            <p>Logos, product launches, and massive drops designed to make your brand the center of attention.</p>
+            <div class="price-tag">CUSTOM QUOTE</div>
+        </div>
+        <div class="service-card">
+            <h3>The Luxury Wall</h3>
+            <p>8x8 premium shimmer walls combined with multi-textured balloon clusters. Perfect for photos.</p>
+            <div class="price-tag">STARTING AT $850</div>
+        </div>
+        <div class="service-card">
+            <h3>Ceiling Installs</h3>
+            <p>Transform your venue from the top down. 1000+ balloon coverage with internal LED lighting.</p>
+            <div class="price-tag">STARTING AT $1,200</div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Balloon Center LLC | Luxury Event Planning</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --teal: #167a71;
+            --dark-teal: #0d4d47;
+            --cream: #f9f7f2;
+            --gold: #c5a059;
+            --white: #ffffff;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+        body { background-color: var(--cream); color: #333; line-height: 1.6; overflow-x: hidden; }
+
+        /* BALLOON ANIMATION CONTAINER */
+        #balloon-container {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 0; /* Behind content */
+            pointer-events: none; /* Allows clicking through to buttons */
+        }
+
+        .balloon {
+            position: absolute;
+            bottom: -150px;
+            background: var(--teal);
+            border-radius: 50% 50% 50% 50% / 40% 40% 60% 60%;
+            opacity: 0.15;
+            animation: float-up 15s linear infinite;
+        }
+
+        @keyframes float-up {
+            0% { transform: translateY(0) rotate(0deg); opacity: 0; }
+            20% { opacity: 0.15; }
+            80% { opacity: 0.15; }
+            100% { transform: translateY(-120vh) rotate(20deg); opacity: 0; }
+        }
+
+        /* NAVIGATION */
+        nav {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky; top: 0; z-index: 1000;
+            box-shadow: 0 2px 15px rgba(0,0,0,0.05);
+        }
+
+        .logo { font-family: 'Playfair Display', serif; font-size: 1.5rem; color: var(--dark-teal); font-weight: 700; text-decoration: none; }
+        .nav-links a { text-decoration: none; color: #444; font-weight: 600; font-size: 0.85rem; margin-left: 25px; transition: 0.3s; }
+        .nav-links a:hover { color: var(--teal); }
+
+        /* HERO SECTION */
+        .hero {
+            position: relative;
+            height: 85vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            background: linear-gradient(rgba(249, 247, 242, 0.7), rgba(249, 247, 242, 0.7)), 
+                        url('https://images.unsplash.com/photo-1530103043960-ef38714abb15?auto=format&fit=crop&q=80');
+            background-size: cover;
+            background-position: center;
+            z-index: 2;
+        }
+
+        .hero-content { max-width: 900px; }
+        .hero-content h1 { font-family: 'Playfair Display', serif; font-size: clamp(2.5rem, 8vw, 4.5rem); color: var(--dark-teal); margin-bottom: 20px; }
+        
+        .btn-main { 
+            background: var(--teal); 
+            color: white; 
+            padding: 18px 40px; 
+            border-radius: 50px; 
+            text-decoration: none; 
+            font-weight: bold; 
+            transition: 0.4s; 
+            display: inline-block; 
+            position: relative;
+            z-index: 10;
+        }
+
+        /* CONTENT SECTIONS */
+        section { position: relative; z-index: 2; background: transparent; }
+        .info-section { padding: 100px 10%; background: var(--white); text-align: center; }
+        .section-tag { color: var(--gold); font-weight: 800; font-size: 0.8rem; letter-spacing: 3px; text-transform: uppercase; margin-bottom: 15px; display: block; }
+        
+        .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; margin-top: 60px; }
+        .feature-card { padding: 40px; background: var(--cream); border-radius: 20px; border: 1px solid rgba(0,0,0,0.05); }
+
+        .cta-bar { background: var(--dark-teal); color: var(--white); padding: 40px; text-align: center; position: relative; z-index: 2; }
+        .cta-bar a { color: var(--gold); text-decoration: none; font-weight: bold; }
+
+        @media (max-width: 768px) { .nav-links { display: none; } }
+    </style>
+</head>
+<body>
+
+    <div id="balloon-container"></div>
+
+    <nav>
+        <a href="index.html" class="logo">Balloon Center LLC</a>
+        <div class="nav-links">
+            <a href="index.html">HOME</a>
+            <a href="services.html">SERVICES</a>
+            <a href="contact.html">CONTACT</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <span class="section-tag">A Stunning Event Experience</span>
+            <h1>Artistry in Every Detail</h1>
+            <p>Do you have a specific event in mind? Let’s bring your vision to life.</p>
+            <br>
+            <a href="contact.html" class="btn-main">Schedule a Consultation</a>
+        </div>
+    </header>
+
+    <section class="info-section">
+        <span class="section-tag">Why Choose Us</span>
+        <h2>Elevating Your Celebrations</h2>
+        <p>Every event deserves to feel beautiful and well put together. Each design is created with care, combining modern styles with creative details made to photograph perfectly.</p>
+
+        <div class="features">
+            <div class="feature-card">
+                <h3>Custom Balloon Designs</h3>
+                <p>Elegant arches and themed displays tailored specifically to your event's unique color palette.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Event Styling & Setup</h3>
+                <p>Seamless setup for any occasion. We handle the heavy lifting so you can focus on the party.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Personalized Touches</h3>
+                <p>Custom colors and unique add-ons that ensure no two events ever look the same.</p>
+            </div>
+        </div>
+    </section>
+
+    <div class="cta-bar">
+        <p>Call or email to book an appointment: <strong>(267) 707-4926</strong> | <a href="mailto:Ballooncenter33@gmail.com">Ballooncenter33@gmail.com</a></p>
+    </div>
+
+    <footer style="padding: 40px; text-align: center; font-size: 0.8rem; color: #999; background: var(--cream);">
+        &copy; 2026 Balloon Center LLC.
+    </footer>
+
+    <script>
+        // Automatic Balloon Generator
+        function createBalloons() {
+            const container = document.getElementById('balloon-container');
+            const balloonCount = 12; // Adjust number of floating balloons
+
+            for(let i = 0; i < balloonCount; i++) {
+                const balloon = document.createElement('div');
+                balloon.className = 'balloon';
+                
+                // Randomize appearance
+                const size = Math.random() * 60 + 40 + 'px';
+                balloon.style.width = size;
+                balloon.style.height = `calc(${size} * 1.2)`;
+                balloon.style.left = Math.random() * 100 + 'vw';
+                
+                // Randomize animation timing
+                balloon.style.animationDuration = Math.random() * 10 + 10 + 's';
+                balloon.style.animationDelay = Math.random() * 8 + 's';
+                
+                // Randomize colors (Teal, Gold, and Dark Teal)
+                const colors = ['#167a71', '#c5a059', '#0d4d47'];
+                balloon.style.background = colors[Math.floor(Math.random() * colors.length)];
+                
+                container.appendChild(balloon);
+            }
+        }
+        createBalloons();
+    </script>
+</body>
+</html>
